@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="#">MyPortfolio</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#profile">Profil</a></li>
+                <li><a href="#about">Deskripsi</a></li>
+                <li><a href="#projects">Projek</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="profile" class="section">
+            <div class="profile-container animate-on-scroll">
+                <h1 class="profile-name">John Doe</h1>
+                <p class="profile-title">Web Developer</p>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="about-container animate-on-scroll">
+                <h2>Deskripsi Singkat</h2>
+                <div class="about-content">
+                    <img src="assets/foto.jpeg" alt="Foto Profil" class="about-pic">
+                    <p>
+                        Saya adalah seorang web developer dengan pengalaman lebih dari 3 tahun dalam menciptakan website yang fungsional dan menarik. Saya memiliki hasrat untuk belajar teknologi baru dan menerapkannya dalam setiap proyek untuk memberikan hasil terbaik.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="animate-on-scroll">Projek Saya</h2>
+            <div class="projects-grid">
+                <div class="project-card animate-on-scroll">
+                    <img src="assets/projek1.png" alt="Proyek 1">
+                    <h3>Projek Alpha</h3>
+                    <p>Deskripsi singkat mengenai proyek Alpha.</p>
+                    <a href="#" class="btn">Lihat Detail</a>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <img src="assets/projek2.png" alt="Proyek 2">
+                    <h3>Projek Beta</h3>
+                    <p>Deskripsi singkat mengenai proyek Beta.</p>
+                    <a href="#" class="btn">Lihat Detail</a>
+                </div>
+                <div class="project-card animate-on-scroll">
+                    <img src="assets/projek3.png" alt="Proyek 3">
+                    <h3>Projek Gamma</h3>
+                    <p>Deskripsi singkat mengenai proyek Gamma.</p>
+                    <a href="#" class="btn">Lihat Detail</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="animate-on-scroll">Skills</h2>
+            <div class="skills-container animate-on-scroll">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">React</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Figma</div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="animate-on-scroll">Kontak Saya</h2>
+            <div class="contact-container animate-on-scroll">
+                <form action="#">
+                    <input type="text" name="name" placeholder="Nama Anda" required>
+                    <input type="email" name="email" placeholder="Email Anda" required>
+                    <textarea name="message" rows="5" placeholder="Pesan Anda" required></textarea>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                </form>
+                <div class="contact-info">
+                    <p>Email: john.doe@example.com</p>
+                    <p>Telepon: +62 123 4567 890</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MyPortfolio. Dibuat dengan ❤️</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
